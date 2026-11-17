@@ -76,3 +76,5 @@ github.com/phuslu/iploc v1.0.20261015 h1:CMFqCt4KbSzXLmPHpe2vnbc4X4iDrtw9CObxYm9
 github.com/phuslu/iploc v1.0.20261015/go.mod h1:VZqAWoi2A80YPvfk1AizLGHavNIG9nhBC8d87D/SeVs=
 github.com/phuslu/iploc v1.0.20261101 h1:gJOvoZZiC4wjU1FUSFcv4C5F3bGsNhfZIoBNkS1U/1I=
 github.com/phuslu/iploc v1.0.20261101/go.mod h1:VZqAWoi2A80YPvfk1AizLGHavNIG9nhBC8d87D/SeVs=
+github.com/phuslu/iploc v1.0.20261115 h1:O6NFBvDubc47VlBC6QD97iBXeXEhdQom4T049VS1x7o=
+github.com/phuslu/iploc v1.0.20261115/go.mod h1:VZqAWoi2A80YPvfk1AizLGHavNIG9nhBC8d87D/SeVs=
